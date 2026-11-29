@@ -1,6 +1,5 @@
 public class Calculator {
     public int add(int a, int b){
-      tennikovia
         return a+b;
     }
     public int dif(int a, int b){
