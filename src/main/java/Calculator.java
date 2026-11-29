@@ -1,17 +1,26 @@
 public class Calculator {
     public int add(int a, int b){
-        //TODO inser your realisation in method add
+        return a+b;
     }
     public int dif(int a, int b){
-        //TODO inser your realisation in method dif
+        return a-b;
     }
     public int div(int a, int b){
-        //TODO inser your realisation in method div
+        if (b == 0) {
+            throw new ArithmeticException("Деление на ноль");
+        }
+        return a / b;
     }
     public int times(int a, int b){
-        //TODO inser your realisation in method times
+        return a * b;
     }
     public int solver(){
-        //TODO inser your realisation in method solver
+        int a = 15;
+        int b = 3;
+        int sum= add(a,b);
+        int dived= div(sum, b);
+        int diff = dif(a, b);
+        int c = times(dived, diff);
+        return c;
     }
 }
