@@ -36,7 +36,7 @@ public class CalculatorTest {
 
     @Test
     public void testSolver() {
-        // Твой solver: a=15, b=3
+        // solver: a=15, b=3
         // sum = 15+3=18
         // dived = 18/3=6
         // diff = 15-3=12
