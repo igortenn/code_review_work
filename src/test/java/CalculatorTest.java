@@ -15,8 +15,12 @@ class CalculatorTest {
     }
 
     @Test
-    void div() {
-        //TODO inser your realisation in test-method div
+
+    public void testDiv() {
+        assertEquals(2, calc.div(10, 5));
+        assertEquals(3, calc.div(9, 3));
+        assertThrows(ArithmeticException.class, () -> calc.div(10, 0));
+
     }
 
     @Test
